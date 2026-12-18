@@ -79,6 +79,7 @@ describe('Registration & User Lifecycle', () => {
     registrationPage.continue();
     header.verifyLoggedInAs(user.name);
 
+    // This site saves nothing in localStorage, the login session is kept in the sessionid cookie
     cy.window().then((win) => {
       cy.log(`localStorage keys: ${Object.keys(win.localStorage).join(', ') || 'none'}`);
     });
@@ -101,6 +102,7 @@ describe('Registration & User Lifecycle', () => {
   it('TC06 - API rejects an already registered email with 400', () => {
     cy.createUserByApi(user).its('responseCode').should('eq', 201);
 
+    // The API always returns HTTP 200, the real status (400) is in responseCode in the body
     cy.createUserByApi(user).then((body) => {
       expect(body.responseCode).to.eq(400);
       expect(body.message).to.eq(messages.apiEmailExists);
