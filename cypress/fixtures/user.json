@@ -1,0 +1,19 @@
+{
+  "name": "Abdullah Test",
+  "title": "Mr",
+  "password": "Test@12345",
+  "day": "15",
+  "month": "January",
+  "year": "2000",
+  "firstName": "Abdullah",
+  "lastName": "Test",
+  "company": "QA Test",
+  "address": "House 12, Street 5, DHA",
+  "address2": "Near Main Boulevard",
+  "country": "United States",
+  "state": "New York",
+  "city": "New York",
+  "zipcode": "10001",
+  "mobile": "03001234567",
+  "wrongPassword": "Wrong@123"
+}

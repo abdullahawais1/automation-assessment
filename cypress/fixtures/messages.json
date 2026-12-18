@@ -1,0 +1,7 @@
+{
+  "accountCreated": "Account Created!",
+  "emailExists": "Email Address already exist!",
+  "invalidLogin": "Your email or password is incorrect!",
+  "apiEmailExists": "Email already exists!",
+  "apiEmailMissing": "Bad request, email parameter is missing in POST request."
+}

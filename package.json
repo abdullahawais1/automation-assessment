@@ -1,0 +1,14 @@
+{
+  "name": "automation-assessment",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "cy:open": "cypress open --e2e --browser chrome",
+    "test": "cypress run --browser chrome",
+    "test:headed": "cypress run --browser chrome --headed"
+  },
+  "devDependencies": {
+    "cypress": "16.6.0",
+    "cypress-mochawesome-reporter": "5.0.0"
+  }
+}
